@@ -3,6 +3,13 @@
 ## Project Overview
 This project analyzes four years of EmporiUm sales data using Microsoft Power BI to identify sales trends, regional performance, and bestselling books.
 
+## Project Files
+
+- **Ventura_capstone3.pbix** – Completed Power BI sales analysis report.
+- **Recorded Video** – Presentation and walkthrough of the Capstone 3 project.
+- **Book List** – Source file containing book titles and authors used in the bestselling books analysis.
+- **Capstone 3 Sample Sales** – Sales dataset used to analyze company-wide and regional sales performance.
+
 ## Report Pages
 
 ### Page 1 – Emporium Sales Performance Overview
