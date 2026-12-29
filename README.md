@@ -21,3 +21,7 @@ This project analyzes four years of EmporiUm sales data using Microsoft Power BI
 
 ## Project Status
 Power BI report visuals, formatting, and business recommendations completed on December 28, 2026.
+
+## Project Video
+
+[Watch the Capstone 3 Power BI Presentation](https://yearuptemp-my.sharepoint.com/:v:/g/personal/eventura_my_yearupunited_org/IQCZkfLGdJ1BR7Q3nG3zk9MhAR8zkR42Mr5fevarsstMrE8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=zU5Oj6)
