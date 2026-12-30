@@ -26,8 +26,13 @@ This project analyzes four years of EmporiUm sales data using Microsoft Power BI
 - Power Query
 - DAX
 
-## Project Status
-Power BI report visuals, formatting, and business recommendations completed on December 28, 2026.
+## Business Recommendations
+
+**1. Regional Sales Growth:** Prioritize targeted marketing campaigns and promotional opportunities in South Carolina to improve its contribution to regional sales. Continue supporting strong-performing markets in Texas and Florida while monitoring sales results to measure the effectiveness of these strategies.
+
+**2. Bestselling Book Promotions:** Use the strong performance of *Harry Potter and the Sorcerer's Stone*, which generated $10,845 in sales, to guide book promotions and inventory planning. Highlight proven bestselling titles in marketing campaigns and use customer purchasing patterns to identify opportunities to increase book sales.
+
+**3. Product Category Strategy:** Prioritize inventory planning and promotional efforts around Technology & Accessories, the highest-revenue category, while continuing to support Textbooks. Evaluate opportunities to improve sales in lower-performing categories through targeted promotions and monitor results to identify which strategies are most effective.
 
 ## Project Video
 
