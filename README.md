@@ -44,3 +44,9 @@ This project analyzes four years of EmporiUm sales data using Microsoft Power BI
 ## Project Video
 
 [Watch the Capstone 3 Power BI Presentation](https://yearuptemp-my.sharepoint.com/:v:/g/personal/eventura_my_yearupunited_org/IQCZkfLGdJ1BR7Q3nG3zk9MhAR8zkR42Mr5fevarsstMrE8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=zU5Oj6)
+
+## PowerPoint Presentation
+
+A four-slide presentation summarizing the South Region sales analysis, business recommendations, and conclusion. The presentation includes an interactive Power BI report with page navigation and year filtering.
+
+**Presentation:** [View PowerPoint Presentation](Ventura_Capstone3_Presentation.pptx)
