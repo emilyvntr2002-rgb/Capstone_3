@@ -9,6 +9,7 @@ This project analyzes four years of EmporiUm sales data using Microsoft Power BI
 - **Recorded Video** – Presentation and walkthrough of the Capstone 3 project.
 - **Book List** – Source file containing book titles and authors used in the bestselling books analysis.
 - **Capstone 3 Sample Sales** – Sales dataset used to analyze company-wide and regional sales performance.
+- Ventura_Capstone3_Presentation.pptx – PowerPoint presentation with an interactive Power BI report.
 
 ## Report Pages
 
