@@ -21,10 +21,12 @@ This project analyzes four years of EmporiUm sales data using Microsoft Power BI
 - Top 10 bestselling books.
 - Business recommendations based on the analysis.
 
-## Tools
-- Microsoft Power BI
-- Power Query
-- DAX
+## Key Findings
+
+- **Top Product Category:** Technology & Accessories generated $76,770,536.07 in sales, making it the highest-revenue product category.
+- **Regional Performance:** Texas led the South Region with $8,330,564.57 in sales, followed by Florida and South Carolina.
+- **Bestselling Book:** Harry Potter and the Sorcerer's Stone ranked first among the general-audience books analyzed, generating $10,845 in sales.
+- **Sales Trends:** The analysis covered sales from January 2022 through December 2025, highlighting changes in performance over time.
 
 ## Business Recommendations
 
@@ -33,6 +35,11 @@ This project analyzes four years of EmporiUm sales data using Microsoft Power BI
 **2. Bestselling Book Promotions:** Use the strong performance of *Harry Potter and the Sorcerer's Stone*, which generated $10,845 in sales, to guide book promotions and inventory planning. Highlight proven bestselling titles in marketing campaigns and use customer purchasing patterns to identify opportunities to increase book sales.
 
 **3. Product Category Strategy:** Prioritize inventory planning and promotional efforts around Technology & Accessories, the highest-revenue category, while continuing to support Textbooks. Evaluate opportunities to improve sales in lower-performing categories through targeted promotions and monitor results to identify which strategies are most effective.
+
+## Tools
+- Microsoft Power BI
+- Power Query
+- DAX
 
 ## Project Video
 
